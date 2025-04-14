@@ -17,6 +17,11 @@ circle.radius = 10;
 
 Func<double, double> del = r => 2 * Math.PI * r;
 
+// Calculate the circumference by passing the function to Calculate method
+double circumference = circle.Calculate(del);
+
+Console.WriteLine($"Circumference of the circle: {circumference}");
+
 public enum Suite
 {
     SPADE,
